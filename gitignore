@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+flenv/
+venv/
+env/
+.venv/
+
+# Model files (too large for GitHub)
+*.pth
+*.onnx
+*.data
+
+# Dataset (downloaded automatically)
+data/
+
+# Output files
+*.png
+*.npy
+fl_results.png
+parallelism_comparison.png
+adaptive_inference.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log

@@ -1,0 +1,8 @@
+flwr==1.7.0
+torch
+torchvision
+numpy
+matplotlib
+onnx
+onnxruntime
+onnxscript
